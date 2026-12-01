@@ -2619,8 +2619,8 @@ a:hover {
   }
 
   .featured-card-img {
-    flex-basis: 240px;
-    min-height: 240px;
+    flex-basis: 300px;
+    min-height: 300px;
   }
 
   .featured-card h3 {
