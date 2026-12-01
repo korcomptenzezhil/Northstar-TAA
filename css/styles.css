@@ -2690,7 +2690,8 @@ a:hover {
   }
 
   .resource-cta-media {
-    min-height: 240px;
+    min-height: 260px;
+    background-position: top center;
   }
 
 }
