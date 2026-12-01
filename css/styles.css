@@ -1100,7 +1100,7 @@ a:hover {
   border: 1px solid rgba(255, 255, 255, 0.18);
   color: #fff;
   border-radius: 999px;
-  height: 52px;
+  height: 42px;
   padding: 0 18px;
   font-size: 0.9rem;
 }
@@ -1117,7 +1117,7 @@ a:hover {
 }
 
 .newsletter-form .btn-peach {
-  height: 52px;
+  height: 42px;
   padding: 0 22px;
   margin-left: 12px;
   flex-shrink: 0;
