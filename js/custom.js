@@ -120,3 +120,26 @@
     }
   });
 })(jQuery);
+
+$(document).ready(function () {
+  // Show/hide button on scroll
+  $(window).on("scroll", function () {
+    if ($(this).scrollTop() > 300) {
+      $(".back-to-top").addClass("show");
+    } else {
+      $(".back-to-top").removeClass("show");
+    }
+  });
+
+  // Smooth scroll to top
+  $(".back-to-top").on("click", function (e) {
+    e.preventDefault();
+
+    $("html, body").animate(
+      {
+        scrollTop: 0,
+      },
+      600,
+    );
+  });
+});
