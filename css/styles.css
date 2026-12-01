@@ -2849,7 +2849,7 @@ a:hover {
   }
 }
 
-@media (max-width: 991.98px) and (max-width: 1199.98px) {
+@media (min-width: 991.98px) and (max-width: 1199.98px) {
   .site-header .navbar {
     flex-direction: column;
     gap: 20px;
