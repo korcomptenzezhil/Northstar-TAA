@@ -2367,7 +2367,7 @@ a:hover {
   border-radius: 8px;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
   color: var(--reg-text);
-  margin-bottom: 20px;
+  /* margin-bottom: 20px; */
   transition: box-shadow 0.15s ease, transform 0.15s ease;
 }
 
@@ -2681,7 +2681,7 @@ a:hover {
   }
 
   .resource-cta {
-    flex-direction: column;
+    flex-direction: column-reverse;
   }
 
   .resource-cta-media {
