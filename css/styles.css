@@ -2647,9 +2647,10 @@ a:hover {
   }
 
   .register-hero-photo {
-    width: 370px;
+    width: 260px;
     height: auto;
     margin-left: 40px;
+    padding: 20px 0;
   }
 
   .register-hero-inner {
@@ -2657,7 +2658,7 @@ a:hover {
   }
 
   .register-hero-media {
-    height: 260px;
+    height: auto;
   }
 
   .register-title {
