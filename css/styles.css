@@ -1630,7 +1630,7 @@ a:hover {
 /* ---------- Body with world map ---------- */
 .register-body {
   background: #fff url("../images/register/register-map.png") center top / 1440px auto no-repeat;
-  padding: 36px 20px 64px;
+  padding: 80px 20px 64px;
 }
 
 .register-wrap {
@@ -1658,7 +1658,7 @@ a:hover {
   content: "";
   position: absolute;
   top: 19px;
-  left: calc(50% + 50px);
+  left: calc(50% + 100px);
   width: calc(100% - 100px);
   max-width: 40px;
   height: 2px;
@@ -2563,6 +2563,10 @@ a:hover {
 }
 
 @media (max-width: 991.98px) {
+  .register-body {
+    padding: 50px 20px 48px;
+  }
+
   .site-header .navbar {
     padding: 14px 0;
   }
