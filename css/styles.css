@@ -2567,6 +2567,10 @@ a:hover {
     padding: 50px 20px 48px;
   }
 
+  .help-btn {
+    white-space: normal;
+  }
+
   .site-header .navbar {
     padding: 14px 0;
   }
