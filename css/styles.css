@@ -2647,8 +2647,8 @@ a:hover {
   }
 
   .register-hero-photo {
-    width: 250px;
-    height: 272px;
+    width: 370px;
+    height: auto;
     margin-left: 40px;
   }
 
