@@ -5,7 +5,7 @@
   --taa-blue: #195e98;
   --taa-peach: #ffcf8b;
   --taa-peach-hover: #ffc06a;
-  --taa-coral: #ed5c4f;
+  --taa-coral: #dc3545;
   --taa-ink: #1d2a2f;
   --taa-muted: #5f6b70;
   --taa-light: #f7f8f6;
@@ -1807,6 +1807,9 @@ a:hover {
   color: var(--reg-text);
   font-size: 0.85rem;
   background-color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .register-input:focus,
@@ -1827,10 +1830,13 @@ a:hover {
   background-size: 14px 14px, 38px 100%;
 }
 
-.register-select:focus {
-  background-image:
-    url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3e%3cpath d='m6 9 6 6 6-6'/%3e%3c/svg%3e"),
-    linear-gradient(var(--taa-teal), var(--taa-teal));
+.register-select:focus,
+.register-form .custom-select.is-invalid,
+.register-form .was-validated .custom-select:invalid {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3e%3cpath d='m6 9 6 6 6-6'/%3e%3c/svg%3e"), linear-gradient(var(--taa-teal), var(--taa-teal));
+  background-repeat: no-repeat;
+  background-position: right 12px center, right top;
+  background-size: 14px 14px, 38px 100%;
 }
 
 /* Password field with show/hide button */
@@ -1958,7 +1964,13 @@ a:hover {
 
 .register-checklist .form-check {
   padding-left: 30px;
-  margin-bottom: 1px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.register-checklist .form-check-input {
+  margin-top: 0;
 }
 
 .register-checklist .form-check-label {

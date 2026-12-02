@@ -35,38 +35,67 @@
         ? Math.round(window.visualViewport.height)
         : window.innerHeight;
 
-      var heroHeight = Math.max(0, viewportHeight - headerHeight - promoHeight);
+      // Get screen resolution.
+      var screenWidth = window.screen.width;
+      var screenHeight = window.screen.height;
 
+      // Resolution-specific conditions.
+      var is1280Resolution = screenWidth === 1280 && screenHeight === 1024;
+
+      var is2048Resolution = screenWidth === 2048 && screenHeight === 1536;
+
+      // Set hero height based on screen resolution.
+      var heroHeight = is1280Resolution
+        ? 620
+        : is2048Resolution
+          ? 1080
+          : Math.max(0, viewportHeight - headerHeight - promoHeight);
+
+      // Update CSS variable.
       document.documentElement.style.setProperty(
         "--hero-carousel-height",
         heroHeight + "px",
       );
 
-      $hero.css("height", heroHeight + "px");
+      // Apply the same height to the hero.
+      $hero.css({
+        height: heroHeight + "px",
+        overflow: "hidden",
+      });
 
-      $hero
-        .find(".carousel-inner, .carousel-item")
-        .css("height", heroHeight + "px");
+      // Apply the same height to carousel elements.
+      $hero.find(".carousel-inner, .carousel-item").css({
+        height: heroHeight + "px",
+      });
 
-      // Video fills the complete hero slide.
+      // Video matches the hero and carousel height.
       $hero.find(".hero-video").css({
         width: "100%",
-        height: "100%",
+        height: heroHeight + "px",
         display: "block",
+        objectFit: "cover",
+        objectPosition: "center center",
       });
     } else {
       // Below 1200px, reset inline styles.
       // Responsive CSS controls hero and video dimensions.
       document.documentElement.style.removeProperty("--hero-carousel-height");
 
-      $hero.css("height", "");
+      $hero.css({
+        height: "",
+        overflow: "",
+      });
 
-      $hero.find(".carousel-inner, .carousel-item").css("height", "");
+      $hero.find(".carousel-inner, .carousel-item").css({
+        height: "",
+      });
 
       $hero.find(".hero-video").css({
         width: "",
         height: "",
         display: "",
+        objectFit: "",
+        objectPosition: "",
       });
     }
   }
@@ -121,8 +150,12 @@
   });
 })(jQuery);
 
+// ========================================
+// Back to Top
+// ========================================
+
 $(document).ready(function () {
-  // Show/hide button on scroll
+  // Show/hide button on scroll.
   $(window).on("scroll", function () {
     if ($(this).scrollTop() > 300) {
       $(".back-to-top").addClass("show");
@@ -131,7 +164,7 @@ $(document).ready(function () {
     }
   });
 
-  // Smooth scroll to top
+  // Smooth scroll to top.
   $(".back-to-top").on("click", function (e) {
     e.preventDefault();
 
