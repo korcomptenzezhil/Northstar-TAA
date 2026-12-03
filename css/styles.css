@@ -527,7 +527,7 @@ a:hover {
 }
 
 .catalog-inner {
-  max-width: 1140px;
+  max-width: 100%;
   margin: 0 auto;
 }
 
@@ -837,7 +837,48 @@ a:hover {
   border-width: 0.22em;
   color: var(--taa-teal);
 }
+.course-loading .lazy-loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 15px;
+}
 
+.course-loading .lazy-loader span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #176b70;
+  animation: lazyLoading 1.2s infinite ease-in-out;
+}
+
+.course-loading .lazy-loader span:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.course-loading .lazy-loader span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.course-loading .lazy-loader span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes lazyLoading {
+
+  0%,
+  60%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+
+  30% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
 .filter-col {
   flex-basis: 190px;
 }
@@ -1249,7 +1290,7 @@ a:hover {
 }
 
 .course-container-wide {
-  max-width: 1288px;
+  max-width: 1360px;
 }
 
 /* ---------- Hero ---------- */
@@ -2068,7 +2109,7 @@ a:hover {
 }
 
 .atl-container {
-  max-width: 1320px;
+  max-width: 1360px;
   margin: 0 auto;
   padding: 0 20px;
 }
@@ -2148,10 +2189,6 @@ a:hover {
     min-height: 0;
     padding-top: 0;
     padding-bottom: 0;
-  }
-
-  .course-hero-atlantis .container-wide {
-    padding-left: 92px;
   }
 }
 
@@ -2582,6 +2619,59 @@ a:hover {
   color: #fff;
   transform: translateY(-5px) scale(1.08);
   box-shadow: 0 8px 20px rgba(0, 89, 102, 0.3);
+}
+
+.register-link {
+  font-size: 14px;
+  color: #555;
+}
+
+.register-link a {
+  color: #005966;
+  font-weight: 600;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.register-link a:hover {
+  color: #003f49;
+}
+
+.login-options {
+  font-size: 14px;
+}
+
+.login-options .form-check-label {
+  cursor: pointer;
+  color: #555;
+}
+
+.login-options .form-check {
+  display: flex;
+  align-items: center;
+}
+
+.login-actions svg {
+  margin-left: 12px;
+}
+
+.login-actions .btn-login {
+  display: inline-flex;
+  align-items: center;
+}
+
+.forgot-password {
+  color: var(--taa-blue);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+.max-w-100 {
+  max-width: 100%;
 }
 
 @keyframes pulse {

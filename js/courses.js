@@ -18,7 +18,7 @@
      "categories": ["Destination", "Rewards"],
      "language": "en",              // ISO code, see LANGUAGE_NAMES
      "isNew": false,
-     "logo": "images/logo-aruba.jpg",
+     "logo": "images/course-logo/logo-aruba.jpg",
      "logoAlt": "Aruba",
      "url": "/courses/aruba",
      "ctaLabel": "Get started"      // optional, defaults per language
@@ -39,7 +39,7 @@
       categories: ["Promotions", "New", "Hotel/Resort"],
       language: "en",
       isNew: true,
-      logo: "images/logo-xcaret.png",
+      logo: "images/course-logo/logo-xcaret.png",
       logoAlt: "Xcaret",
       url: "#",
       description:
@@ -50,7 +50,7 @@
       title: "Air France and KLM Specialist Program",
       categories: ["Airlines"],
       language: "en",
-      logo: "images/logo-airfrance-klm.png",
+      logo: "images/course-logo/logo-airfrance-klm.png",
       logoAlt: "Air France KLM",
       url: "#",
       description:
@@ -62,7 +62,7 @@
       title: "Le programme spécialiste Air France et KLM",
       categories: ["Airlines"],
       language: "fr",
-      logo: "images/logo-airfrance-klm.png",
+      logo: "images/course-logo/logo-airfrance-klm.png",
       logoAlt: "Air France KLM",
       url: "#",
       description:
@@ -74,7 +74,7 @@
       title: "Allianz Travel Protection Partners",
       categories: ["Services"],
       language: "en",
-      logo: "images/logo-allianz.jpg",
+      logo: "images/course-logo/logo-allianz.jpg",
       logoAlt: "Allianz",
       url: "#",
       description:
@@ -86,7 +86,7 @@
       title: "Visit Algarve Specialist Program",
       categories: ["Destination"],
       language: "en",
-      logo: "images/logo-visit-algarve.png",
+      logo: "images/course-logo/logo-visit-algarve.png",
       logoAlt: "Visit Algarve Portugal",
       url: "#",
       description:
@@ -98,7 +98,7 @@
       title: "Arizona Specialist Program",
       categories: ["Destination"],
       language: "en",
-      logo: "images/logo-arizona.jpg",
+      logo: "images/course-logo/logo-arizona.jpg",
       logoAlt: "Arizona",
       url: "#",
       description:
@@ -110,7 +110,7 @@
       title: "Aruba Certified Expert Program",
       categories: ["Destination", "Rewards"],
       language: "en",
-      logo: "images/logo-aruba.jpg",
+      logo: "images/course-logo/logo-aruba.jpg",
       logoAlt: "Aruba",
       url: "aruba.html",
       description:
@@ -122,7 +122,7 @@
       title: "Atlantis Ambassador",
       categories: ["Hotel/Resort", "Luxury", "Rewards", "Tours"],
       language: "en",
-      logo: "images/logo-atlantis.jpg",
+      logo: "images/course-logo/logo-atlantis.jpg",
       logoAlt: "Atlantis Paradise Island Bahamas",
       url: "atlantis-ambassador.html",
       description:
@@ -151,7 +151,7 @@
     this.$loading = $('#courseLoading');
     this.$sentinel = $('#courseSentinel');
     this.loadDelay = parseInt($root.data('load-delay'), 10);
-    if (isNaN(this.loadDelay)) this.loadDelay = 400;
+    if (isNaN(this.loadDelay)) this.loadDelay = 600;
     this.isLoadingMore = false;
     this.loadTimer = null;
     this.$search = $('#courseSearch');
