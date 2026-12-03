@@ -837,6 +837,7 @@ a:hover {
   border-width: 0.22em;
   color: var(--taa-teal);
 }
+
 .course-loading .lazy-loader {
   display: flex;
   align-items: center;
@@ -865,6 +866,12 @@ a:hover {
   animation-delay: 0.4s;
 }
 
+.banner-hero {
+  background: var(--taa-teal);
+  height: 400px;
+  overflow: hidden;
+}
+
 @keyframes lazyLoading {
 
   0%,
@@ -879,6 +886,7 @@ a:hover {
     transform: scale(1.2);
   }
 }
+
 .filter-col {
   flex-basis: 190px;
 }
