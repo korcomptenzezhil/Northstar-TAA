@@ -323,7 +323,19 @@
   margin-top: 100px;
 }
 
+.article-pagination .page-item.disabled {
+  pointer-events: none;
+  opacity: 0.45;
+}
 
+.article-pagination .page-link {
+  cursor: pointer;
+}
+
+.article-pagination .page-item.active .page-link {
+  background: var(--taa-teal);
+  color: #fff;
+}
 /* ==========================================
    RESPONSIVE - TABLET
 ========================================== */
