@@ -336,6 +336,7 @@
   background: var(--taa-teal);
   color: #fff;
 }
+
 /* ==========================================
    RESPONSIVE - TABLET
 ========================================== */
@@ -373,7 +374,9 @@
 
   .article-pager-info {
     justify-content: center;
-    margin-bottom: 16px;
+    margin-bottom: 25px;
+    flex-direction: column;
+    gap: 20px;
   }
 
   .article-body .article-lead {
@@ -386,6 +389,10 @@
 
   .article-cta {
     margin-top: 56px;
+  }
+
+  .article-entries {
+    margin: 0;
   }
 
 }
