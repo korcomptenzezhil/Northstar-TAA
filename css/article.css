@@ -426,7 +426,7 @@
   justify-content: center;
   gap: 7px;
   background: rgba(255, 255, 255, 0.75);
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .lazy-loader.show {
