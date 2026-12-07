@@ -1,6 +1,9 @@
 /* ==========================================
    ARTICLE COMMON STYLES
 ========================================== */
+.article-listing-wrap {
+  position: relative;
+}
 
 .article-page {
   padding: 40px 0 72px;
@@ -362,7 +365,7 @@
    RESPONSIVE - MOBILE
 ========================================== */
 
-@media (max-width: 767.98px) {
+@media (max-width: 575.98px) {
 
   .article-feature-body {
     padding: 28px 22px;
@@ -370,13 +373,16 @@
 
   .article-pager {
     justify-content: center;
+    flex-direction: column;
+    align-items: end;
   }
 
   .article-pager-info {
-    justify-content: center;
+    justify-content: space-between;
     margin-bottom: 25px;
-    flex-direction: column;
+    flex-direction: row;
     gap: 20px;
+    width: 100%;
   }
 
   .article-body .article-lead {
@@ -408,4 +414,59 @@
     transition: none;
   }
 
+}
+
+
+.lazy-loader {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 12px;
+}
+
+.lazy-loader.show {
+  display: flex;
+}
+
+.lazy-loader span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--taa-teal);
+  animation: articleLoading 1.2s infinite ease-in-out;
+}
+
+.lazy-loader span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.lazy-loader span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes articleLoading {
+
+  0%,
+  60%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+
+  30% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lazy-loader span {
+    animation: none;
+    opacity: 1;
+  }
 }
