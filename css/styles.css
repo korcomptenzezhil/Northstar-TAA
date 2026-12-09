@@ -2170,7 +2170,8 @@ a:hover {
   min-height: 100vh;
 }
 
-.course-hero-video {
+.course-hero-video,
+.course-hero-bg {
   position: relative;
   inset: 0;
   width: 100%;
@@ -2210,7 +2211,9 @@ a:hover {
 }
 
 @media (min-width: 768px) {
-  .course-hero-video {
+
+  .course-hero-video,
+  .course-hero-bg {
     object-fit: cover;
     position: absolute;
   }
@@ -3005,7 +3008,8 @@ a:hover {
     min-height: 380px;
   }
 
-  .course-hero-video {
+  .course-hero-video,
+  .course-hero-bg {
     z-index: 10;
   }
 
