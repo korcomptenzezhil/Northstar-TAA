@@ -2135,6 +2135,14 @@ a:hover {
   margin: 56px 0 26px;
 }
 
+.atl-heading-1 {
+  color: var(--taa-blue);
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.1;
+  margin: 20px 0 0;
+}
+
 .atl-content .atl-container>.atl-heading:first-child {
   margin-top: 0;
 }
@@ -2280,7 +2288,7 @@ a:hover {
 }
 
 .points-table td:last-child {
-  font-size: 1.3rem;
+  font-size: 1.15rem;
   font-weight: 700;
 }
 
@@ -2290,6 +2298,10 @@ a:hover {
 
 .atl-details {
   padding-top: 0;
+}
+
+.points-table-ws-wrap tr td {
+  white-space: normal !important;
 }
 
 /* ---------- Resource Center ---------- */
@@ -2347,7 +2359,7 @@ a:hover {
 .resource-video {
   position: relative;
   max-width: 1210px;
-  margin: 32px auto 56px;
+  margin: 32px auto 0;
   border-radius: 24px;
   overflow: hidden;
   background: #0d2f36;
@@ -2694,6 +2706,51 @@ a:hover {
   100% {
     box-shadow: 0 0 0 0 rgba(0, 89, 102, 0);
   }
+}
+
+.social-media-grid {
+  margin-top: 0;
+  margin-bottom: 50px;
+}
+
+.social-media-grid ul {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.social-media-grid ul li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  color: #195E98;
+  background: transparent;
+  border: 1px solid #195E98;
+  border-radius: 50%;
+  font-size: 22px;
+  text-decoration: none;
+  transition: all 0.35s ease;
+}
+
+.social-media-grid ul li a:hover {
+  color: #ffffff;
+  background: #195E98;
+  border-color: #195E98;
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(25, 94, 152, 0.25);
+}
+
+.social-media-grid ul li a i {
+  transition: transform 0.35s ease;
+}
+
+.social-media-grid ul li a:hover i {
+  transform: scale(1.15);
 }
 
 /* ---------- Responsive ---------- */
