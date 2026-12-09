@@ -2057,6 +2057,7 @@ a:hover {
 .register-form .invalid-feedback {
   font-size: 0.72rem;
   padding: 0 8px;
+  color: var(--reg-red);
 }
 
 .register-form .invalid-feedback:not(:empty) {
