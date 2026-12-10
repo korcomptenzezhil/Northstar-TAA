@@ -992,6 +992,20 @@ a:hover {
   width: 100%;
   display: flex;
   flex-direction: column;
+  position: relative;
+}
+
+.t-slide .testimonial-card::before {
+  content: "";
+  display: block;
+  background: url("../images/ribbon-shield.png") no-repeat;
+  background-size: auto;
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  top: 0;
+  right: 15px;
+  background-size: 70%;
 }
 
 .t-slide .testimonial-author {
