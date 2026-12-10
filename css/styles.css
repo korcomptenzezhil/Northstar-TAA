@@ -1016,6 +1016,88 @@ a:hover {
   pointer-events: none;
 }
 
+/* Privacy Policy & Terms Content */
+.legal-content {
+  padding: 20px;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.modal .modal-title {
+  font-size: 1.85rem;
+}
+
+.legal-content h2 {
+  color: #195E98;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 24px 0 12px;
+}
+
+.legal-content h3 {
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 20px 0 10px;
+}
+
+.legal-content p {
+  margin-bottom: 14px;
+}
+
+.legal-content ul,
+.legal-content ol {
+  padding-left: 22px;
+  margin-bottom: 16px;
+}
+
+.legal-content li {
+  margin-bottom: 8px;
+}
+
+.legal-content a {
+  color: #195E98;
+  text-decoration: underline;
+}
+
+.legal-content a:hover {
+  color: #123f68;
+}
+
+/* Modal */
+.legal-modal .modal-dialog {
+  max-width: 850px;
+}
+
+.legal-modal .modal-body {
+  max-height: 65vh;
+  overflow-y: auto;
+}
+
+.legal-content ol.legal-alpha-list {
+  list-style-type: lower-alpha;
+  padding-left: 25px;
+  margin: 12px 0 30px;
+}
+
+.legal-content ol.legal-alpha-list li {
+  padding-left: 6px;
+  margin-bottom: 10px;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.legal-content ol.legal-alpha-list li::marker {
+  color: #195E98;
+  font-weight: 600;
+}
+
+.brand-logo {
+  width: 150px;
+}
+
 @media (min-width: 768px) {
   .t-slide {
     flex-basis: calc((100% - 24px) / 2);
