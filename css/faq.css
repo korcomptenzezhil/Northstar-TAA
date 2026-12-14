@@ -68,7 +68,7 @@ body {
     text-align: left;
     font-family: inherit;
     font-size: 16px;
-    font-weight: 500;
+    font-weight: 700;
     line-height: 1.5;
     cursor: pointer;
 }
@@ -103,6 +103,7 @@ body {
     display: inline-block;
     transform: rotate(0deg);
     transition: transform 0.35s ease;
+    font-size: 15px;
 }
 
 /* Active: Plus rotates into Minus */
@@ -127,7 +128,7 @@ body {
 .faq-answer p {
     margin: 0;
     color: #666b70;
-    font-size: 15px;
+    font-size: 16px;
     font-weight: 400;
     line-height: 1.75;
 }
@@ -159,7 +160,7 @@ body {
 
     .faq-question {
         padding: 14px 15px;
-        font-size: 14px;
+        font-size: 16px;
     }
 
     .faq-icon {
@@ -171,7 +172,7 @@ body {
     }
 
     .faq-answer p {
-        font-size: 12px;
+        font-size: 15px;
         line-height: 1.7;
     }
 }
@@ -188,7 +189,7 @@ body {
 
     .faq-question {
         padding: 13px;
-        font-size: 13px;
+        font-size: 14px;
     }
 
     .faq-answer-inner {
