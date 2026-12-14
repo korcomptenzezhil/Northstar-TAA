@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "question": "What does your agency specialize in?",
+    "answer": "We specialize in helping startups design, build, and scale AI-powered products. Our expertise includes AI strategy, UX/UI design, automation tools, and product development for SaaS, tech, and data-driven businesses.",
+    "active": true
+  },
+  {
+    "id": 2,
+    "question": "Do you work with early-stage startups?",
+    "answer": "Yes! We work with early-stage startups and established businesses, helping them turn ideas into scalable digital products with the right strategy and technology.",
+    "active": false
+  },
+  {
+    "id": 3,
+    "question": "How long does a typical project take?",
+    "answer": "Project timelines depend on the scope and complexity. A typical design project may take 2–4 weeks, while a complete product development project may take longer.",
+    "active": false
+  },
+  {
+    "id": 4,
+    "question": "Can you integrate AI into my existing product?",
+    "answer": "Absolutely. We can integrate AI capabilities into your existing applications, automate workflows, and improve product experiences using suitable AI technologies.",
+    "active": false
+  },
+  {
+    "id": 5,
+    "question": "What do you need from me to get started?",
+    "answer": "We start with a discussion about your business goals, project requirements, target audience, and expectations. Any existing designs or documentation are also helpful.",
+    "active": false
+  },
+  {
+    "id": 6,
+    "question": "How do you ensure quality?",
+    "answer": "We follow a structured process that includes design reviews, development testing, quality checks, and continuous feedback to deliver reliable results.",
+    "active": false
+  }
+]
