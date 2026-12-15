@@ -2874,6 +2874,10 @@ a:hover {
   .hero-carousel .carousel-item {
     height: 530px;
   }
+
+  .course-hero-atlantis {
+    min-height: 480px;
+  }
 }
 
 @media (max-width: 991.98px) {
