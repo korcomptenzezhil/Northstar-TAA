@@ -872,6 +872,11 @@ a:hover {
   overflow: hidden;
 }
 
+.banner-hero img {
+  height: 100%;
+}
+
+
 @keyframes lazyLoading {
 
   0%,
@@ -3016,6 +3021,16 @@ a:hover {
     background-position: top center;
   }
 
+  .banner-hero {
+    height: 350px;
+    overflow: hidden;
+  }
+
+  .banner-hero img {
+    height: 100%;
+    object-fit: cover;
+  }
+
 }
 
 @media (max-width: 767.98px) {
@@ -3170,11 +3185,21 @@ a:hover {
   .course-hero-has-video::after {
     background-image: none;
   }
+
+  .banner-hero {
+    height: 300px;
+    overflow: hidden;
+  }
 }
 
 @media (max-width: 576px) {
   .hero-carousel .carousel-item {
     height: 220px;
+  }
+
+  .banner-hero {
+    height: 250px;
+    overflow: hidden;
   }
 }
 
