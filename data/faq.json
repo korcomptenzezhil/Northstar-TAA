@@ -1,38 +1,50 @@
 [
   {
     "id": 1,
-    "question": "What does your agency specialize in?",
-    "answer": "We specialize in helping startups design, build, and scale AI-powered products. Our expertise includes AI strategy, UX/UI design, automation tools, and product development for SaaS, tech, and data-driven businesses.",
+    "question": "I cannot login to Travel Agent Academy.",
+    "answer": "Please try&nbsp;<a href=\"/forgot-password/\">resetting your password</a>&nbsp;by using the 'Forgot Password' link. You will receive an email with a reset password link. Click the link, choose a new password, and clear your cache before you try to login. If you continue to experience issues, please contact our&nbsp;<a href=\"mailto:support@travelagentacademy.com\">support team</a>&nbsp;with details of your troubleshooting steps.",
     "active": true
   },
   {
     "id": 2,
-    "question": "Do you work with early-stage startups?",
-    "answer": "Yes! We work with early-stage startups and established businesses, helping them turn ideas into scalable digital products with the right strategy and technology.",
+    "question": "Where do I locate my certificates?",
+    "answer": "After logging into Travel Agent Academy:<br>1. Click \"My Dashboard\" at the top right of the page.<br>2. From there, click \"Certifications.\" This page will list all of your graduate certificates available in the TAA portal.<br>3. Click \"View Certificate\" to download or print your certificate.",
     "active": false
   },
   {
     "id": 3,
-    "question": "How long does a typical project take?",
-    "answer": "Project timelines depend on the scope and complexity. A typical design project may take 2–4 weeks, while a complete product development project may take longer.",
+    "question": "A chapter link led me outside of the course and now I can’t go back.",
+    "answer": "Course content remains open in its own course window in addition to what pops up via the outside link. Once you click into each required link for more information, you won't be able to hit 'back,' since a new window opens up. Simply close the new tab or window and return to the course content window to continue. Depending on your browser, you might need to search where your course content window goes when you click a chapter link. For example, in Google Chrome the course content window automatically minimizes into the task bar.",
     "active": false
   },
   {
     "id": 4,
-    "question": "Can you integrate AI into my existing product?",
-    "answer": "Absolutely. We can integrate AI capabilities into your existing applications, automate workflows, and improve product experiences using suitable AI technologies.",
+    "question": "Where do I log my Aruba bookings?",
+    "answer": "Please log in using your Travel Agent Academy credentials, then go to <a class=\"text-white\" href=\"http://rewards.arubacertifiedexpert.com\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"text-decoration:underline;\">Rewards</a>. For rewards-related questions, please contact the Aruba Tourism office directly.",
     "active": false
   },
   {
     "id": 5,
-    "question": "What do you need from me to get started?",
-    "answer": "We start with a discussion about your business goals, project requirements, target audience, and expectations. Any existing designs or documentation are also helpful.",
+    "question": "Where do I log my Atlantis, Paradise Island bookings?",
+    "answer": "Please log in using your Travel Agent Academy credentials, then go to <a href=\"http://www.atlantisambassador.com/Rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Rewards</a>.",
     "active": false
   },
   {
     "id": 6,
-    "question": "How do you ensure quality?",
-    "answer": "We follow a structured process that includes design reviews, development testing, quality checks, and continuous feedback to deliver reliable results.",
+    "question": "Where do I locate my Jamaica Travel Specialist Certification?",
+    "answer": "After logging into the One Love Rewards portal:<br>1. Click \"My Dashboard\" under Specialist Programs on the navigation bar.<br>2. Go to the \"Certifications\" tab. This page will list all of your graduate certificates.<br>3. Click \"View Certificate\" to download or print your certificate.",
+    "active": false
+  },
+  {
+    "id": 7,
+    "question": "I don’t have access to my registered email address. How do I change my One Love Rewards email address?",
+    "answer": "Please do NOT create a new account. Contact <a href=\"mailto:support@travelagentacademy.com\">Email Support</a> for assistance with changing the email address on your original account. Accounts can no longer be merged.",
+    "active": false
+  },
+  {
+    "id": 8,
+    "question": "Need more help?",
+    "answer": "Contact <a href=\"mailto:support@travelagentacademy.com\">Email Support</a> using the <a href=\"https://www.travelagentacademy.com/contact-us\" target=\"_blank\" rel=\"noopener noreferrer\">contact form</a> or email us directly at <a href=\"mailto:support@travelagentacademy.com\">support@travelagentacademy.com</a>.",
     "active": false
   }
 ]
