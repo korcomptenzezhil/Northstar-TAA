@@ -1,0 +1,871 @@
+/* ==========================================
+   Dashboard Overview
+========================================== */
+
+.dashboard-overview {
+    width: 100%;
+    padding: 25px 6%;
+    background: #f5efd9;
+}
+
+/* Dashboard Content */
+.dashboard-content {
+    padding: 15px 0;
+}
+
+.dashboard-eyebrow {
+    display: block;
+    margin-bottom: 12px;
+    color: #07515b;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.dashboard-content h1 {
+    margin: 0 0 12px;
+    color: #153d4c;
+    font-family: Georgia, serif;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.dashboard-content p {
+    margin: 0 0 22px;
+    color: #53605e;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* New Booking Button */
+.btn-dashboard,
+.btn-redeem {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 11px 16px;
+    border: 0;
+    border-radius: 6px;
+    background: #00545c;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.btn-dashboard:hover,
+.btn-redeem:hover {
+    background: #003e45;
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Points Card */
+.points-card {
+    width: 100%;
+    max-width: 430px;
+    margin-left: auto;
+    padding: 18px 23px;
+    border: 1px solid #e3e0d5;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(35, 49, 39, 0.10);
+}
+
+/* Card Header */
+.points-card-header {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 9px;
+}
+
+.points-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 9px;
+    background: #f7d49c;
+    color: #164454;
+    font-size: 23px;
+}
+
+.points-card-header h3 {
+    margin: 0;
+    color: #173d4c;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* Current Balance */
+.points-balance {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 14px;
+    margin-bottom: 9px;
+    border-radius: 7px;
+    background: #f8f0dc;
+    color: #183c4a;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.balance-value {
+    display: flex;
+    align-items: baseline;
+    gap: 7px;
+}
+
+.balance-value strong {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    line-height: 1;
+}
+
+.balance-value span {
+    font-size: 12px;
+}
+
+/* Points Details */
+.points-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.points-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    color: #596363;
+    font-size: 13px;
+}
+
+.points-row strong {
+    color: #00545c;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Redeem Button */
+.points-card-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 11px;
+}
+
+.btn-redeem {
+    padding: 11px 16px;
+}
+
+
+/* ==========================================
+   Dashboard Navigation
+========================================== */
+
+.dashboard-nav {
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-left: 0;
+    border-right: 0;
+}
+
+.dashboard-nav-list {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    margin: 0;
+    list-style: none;
+}
+
+.dashboard-nav-list li {
+    margin: 0;
+    padding: 0;
+}
+
+.dashboard-nav-list li a {
+    display: block;
+    padding: 12px 16px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    color: #455756;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* Active Navigation */
+.dashboard-nav-list li.active a {
+    border-color: #c6d8d6;
+    background: #eaf3f2;
+    color: #07545b;
+}
+
+/* Hover */
+.dashboard-nav-list li:not(.active) a:hover {
+    background: #f4f7f6;
+    color: #07545b;
+}
+
+
+/* ==========================================
+   Activity Section
+========================================== */
+
+.activity-section {
+    width: 100%;
+    padding: 30px 0;
+    background: #f5f6f8;
+}
+
+/* Activity Card */
+.activity-card {
+    margin-bottom: 24px;
+    overflow: hidden;
+    border: 1px solid #dfe3e2;
+    border-radius: 9px;
+    background: #ffffff;
+}
+
+/* Card Header */
+.activity-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 11px 20px;
+    background: #f5efd9;
+}
+
+.activity-card-header h3 {
+    margin: 0;
+    color: #173e4e;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.activity-total {
+    color: #475452;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* ==========================================
+   Table Controls
+========================================== */
+
+.table-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: #ffffff;
+}
+
+.table-controls label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    color: #596463;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.entries-select {
+    height: 28px;
+    min-width: 40px;
+    padding: 3px 6px;
+    border: 1px solid #dfe4e3;
+    border-radius: 5px;
+    background: #ffffff;
+    color: #07545c;
+    font-size: 12px;
+    outline: none;
+}
+
+
+/* ==========================================
+   Activity Table
+========================================== */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.activity-table {
+    width: 100%;
+    min-width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.activity-table thead {
+    background: #eaf3f2;
+}
+
+.activity-table th {
+    padding: 11px 20px;
+    color: #183e4d;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    border: 0;
+}
+
+.activity-table td {
+    padding: 11px 20px;
+    color: #56615f;
+    font-size: 13px;
+    vertical-align: middle;
+    border: 0;
+    white-space: nowrap;
+}
+
+.activity-table tbody tr:nth-child(even) {
+    background: #f8faf9;
+}
+
+.activity-table tbody tr:nth-child(odd) {
+    background: #ffffff;
+}
+
+.activity-table td:first-child {
+    color: #173e4e;
+    font-weight: 600;
+}
+
+.activity-table td a {
+    color: #07545b;
+    text-decoration: underline;
+}
+
+.activity-table td a:hover {
+    color: #003e45;
+}
+
+
+/* ==========================================
+   Status Badges
+========================================== */
+
+.status-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.status-confirmed {
+    background: #f9efd6;
+    color: #71501e;
+}
+
+.status-completed {
+    background: #e5f1eb;
+    color: #245a43;
+}
+
+.status-pending {
+    background: #fff2d9;
+    color: #8a641c;
+}
+
+.status-verification {
+    background: #e5eff5;
+    color: #23556a;
+}
+
+.status-cancelled {
+    background: #f8e5e5;
+    color: #9a3939;
+}
+
+
+/* ==========================================
+   Table Footer
+========================================== */
+
+.table-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 10px 20px;
+    background: #ffffff;
+}
+
+.table-info {
+    color: #596463;
+    font-size: 12px;
+    background-color: transparent;
+}
+
+
+/* ==========================================
+   Pagination
+========================================== */
+
+.table-pagination {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.pagination-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: 1px solid #e1e6e5;
+    border-radius: 5px;
+    background: #ffffff;
+    color: #244b55;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.pagination-btn:hover:not(:disabled) {
+    background: #dcebea;
+    color: #00545c;
+}
+
+.pagination-btn.active {
+    border-color: #00545c;
+    background: #00545c;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.pagination-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+
+/* ==========================================
+   Empty State
+========================================== */
+
+.empty-state {
+    padding: 25px 15px !important;
+    text-align: center !important;
+    white-space: normal !important;
+}
+
+.empty-state strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #173e4e;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.empty-state span {
+    color: #697370;
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   Filter Card
+========================================== */
+
+.filter-card {
+    margin-bottom: 24px;
+    overflow: hidden;
+}
+
+.filter-card .filter-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.filter-card .filter-toggle i {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.filter-card.collapsed .filter-toggle i {
+    transform: rotate(180deg);
+}
+
+.filter-body {
+    padding: 20px;
+}
+
+.filter-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px 16px;
+}
+
+.filter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.filter-field label {
+    color: #173e4e;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.filter-field input,
+.filter-field select {
+    width: 100%;
+    height: 37px;
+    padding: 7px 12px;
+    border: 1px solid #d9dfdd;
+    border-radius: 5px;
+    background: #fff;
+    color: #53615f;
+    font-size: 13px;
+    outline: none;
+}
+
+.filter-field input:focus,
+.filter-field select:focus {
+    border-color: #005b64;
+    box-shadow: 0 0 0 2px rgba(0, 91, 100, 0.08);
+}
+
+.filter-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e5e3;
+}
+
+.btn-filter-reset,
+.btn-filter-search,
+.btn-excel {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 38px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-filter-reset {
+    background: #fff;
+    color: #005b64;
+    border: 1px solid #cbd5d2;
+}
+
+.btn-filter-search,
+.btn-excel {
+    background: #005b64;
+    color: #fff;
+    border: 1px solid #005b64;
+}
+
+.btn-filter-reset:hover {
+    background: #f1f6f5;
+}
+
+.btn-filter-search:hover,
+.btn-excel:hover {
+    background: #00464e;
+}
+
+.filter-card.collapsed .filter-body {
+    display: none;
+}
+
+.dashboard-nav-more {
+    display: none;
+    position: relative;
+}
+
+.more-btn {
+    border: 0;
+    background: transparent;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    padding: 10px 15px;
+    font-size: 13px;
+}
+
+.more-dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 160px;
+    padding: 8px 0;
+    margin: 0;
+    list-style: none;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    border-radius: 6px;
+    z-index: 99;
+}
+
+.more-dropdown li {
+    display: block;
+}
+
+.more-dropdown li a {
+    display: block;
+    padding: 10px 15px;
+    color: #333;
+    text-decoration: none;
+}
+
+.more-dropdown li a:hover {
+    background: #f5f5f5;
+}
+
+.dashboard-nav-more.open .more-dropdown {
+    display: block;
+}
+
+/* ==========================================
+   Responsive: Tablet - 991px
+========================================== */
+
+@media (max-width: 991px) {
+
+    .dashboard-overview {
+        padding: 30px 4%;
+    }
+
+    .dashboard-content {
+        margin-bottom: 25px;
+    }
+
+    .points-card {
+        max-width: 100%;
+    }
+
+    /* Filter: Two Columns */
+    .filter-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .table-responsive {
+        overflow-x: visible;
+    }
+
+    .activity-table-responsive {
+        padding: 0 20px;
+    }
+
+    .activity-table {
+        width: 100%;
+        border: 0;
+        min-width: 100%;
+    }
+
+    .activity-table thead {
+        display: none;
+    }
+
+    .activity-table tbody {
+        display: block;
+        width: 100%;
+    }
+
+    .activity-table tbody tr {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        border: 1px solid #e5e5e5;
+        border-radius: 8px;
+        margin-bottom: 15px;
+        padding: 10px;
+    }
+
+    .activity-table tbody td {
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+        border: 0;
+        min-width: 0;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .activity-table tbody td::before {
+        content: attr(data-label);
+        font-size: 12px;
+        font-weight: 600;
+        color: #777;
+        margin-bottom: 5px;
+    }
+
+    .activity-table tbody td.empty-state {
+        grid-column: 1 / -1;
+        text-align: center;
+    }
+}
+
+
+/* ==========================================
+   Responsive: Mobile - 767px
+========================================== */
+
+@media (max-width: 767px) {
+
+    .dashboard-overview {
+        padding: 30px 20px;
+    }
+
+    .dashboard-content h1 {
+        font-size: 38px;
+    }
+
+    .dashboard-content p {
+        font-size: 15px;
+    }
+
+    .points-card {
+        padding: 18px;
+    }
+
+    /* Activity Section */
+    .activity-section {
+        padding: 20px 0;
+    }
+
+    .activity-card-header {
+        padding: 12px 15px;
+    }
+
+    .activity-card-header h3 {
+        font-size: 19px;
+    }
+
+    .table-controls,
+    .table-footer {
+        padding: 10px 15px;
+    }
+
+    .table-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .activity-table {
+        min-width: 100%;
+    }
+
+    .activity-table th,
+    .activity-table td {
+        padding: 10px 14px;
+    }
+
+    /* Filter: One Column */
+    .filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .filter-body {
+        padding: 15px;
+    }
+
+    .filter-actions {
+        flex-direction: column-reverse;
+    }
+
+    .filter-actions button {
+        width: 100%;
+    }
+
+    .activity-table tbody tr {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        padding: 0;
+    }
+}
+
+
+/* ==========================================
+   Responsive: Small Mobile - 575px
+========================================== */
+
+@media (max-width: 575px) {
+
+    .dashboard-nav-list {
+        width: max-content;
+        min-width: 100%;
+        gap: 4px;
+    }
+
+    .dashboard-nav-list li a {
+        padding: 11px 13px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .filter-grid {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+
+    .dashboard-nav-list {
+        display: flex;
+        align-items: center;
+        flex-wrap: nowrap;
+    }
+
+    .dashboard-nav-list>li:nth-child(n+3):not(.dashboard-nav-more) {
+        display: none;
+    }
+
+    .dashboard-nav-more {
+        display: block;
+        margin-left: auto;
+    }
+}
+
+
+/* ==========================================
+   Responsive: Extra Small - 400px
+========================================== */
+
+@media (max-width: 400px) {
+
+    .dashboard-content h1 {
+        font-size: 32px;
+    }
+
+    .points-row {
+        font-size: 12px;
+    }
+
+    .points-row strong {
+        font-size: 12px;
+    }
+}
